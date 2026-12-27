@@ -7,6 +7,8 @@
 ![Pull Requests](https://img.shields.io/github/issues-pr/cxbxmxcx/Nexus)
 ![Code Size](https://img.shields.io/github/languages/code-size/cxbxmxcx/Nexus)
 
+> **Free video courses:** [AI Agents Explained for Students](https://micheal-lanham.com/courses/ai-agents-explained-for-students/) (starts 1 January 2027) and [Learn AI Filmmaking](https://micheal-lanham.com/courses/learn-ai-filmmaking/), on YouTube at [The Bearded AI Guy](https://www.youtube.com/@bearded-ai-guy).
+
 ## Introduction
 
 Nexus is an innovative, open-source platform developed to assist in the development, testing, and hosting of AI Agents. It is being developed in tandem with writing the book AI Agents In Action from Manning Publications. The platform is built upon the Python web application framework Streamlit, and offers a user-friendly chat and dashboard interface. This platform facilitates the creation of intelligent dashboards, prototypes, and AI-Agent chat applications, making it a versatile tool for developers at all levels.
